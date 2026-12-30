@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="acez — reading, streaming and gaming directory.">
+  <title>Page not found · acez</title>
+  <link rel="icon" href="assets/artwork.webp">
+  <link rel="stylesheet" href="assets/style.css" integrity="sha384-Sf+ccsPOe3bk6Ls6tg/0zmsWDJOIvYPYqXjdN+tnWhTa+QXYxlxFV5UspJKexNu0">
+  <script defer src="assets/catalog.js" integrity="sha384-cI0M8CZvNpbYB9/MzhZFGJm8nWbMZ9JgEkdVpUfkW5RXvqD99OFiMwG6fp1a4NwI"></script>
+  <script defer src="assets/app.js" integrity="sha384-wC2boA2KB6SCCuGUiEbUwENZzxlydcDGo8yd54QyEIX5s4vRmtHtzqtMKpadM4n8"></script>
+  <script defer src="assets/motion.js" integrity="sha384-TfKWOGmGlBdKPj7lYvmjGOQ0qHnun0jDZ9ZciSnfrXyf/G0eVSC5PgI9eRLWGdvN"></script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="acez home"><img src="assets/artwork.webp" alt="" width="34" height="34"><span>acez<span class="brand-dot">.</span></span></a>
+  <nav class="topnav" aria-label="Main navigation"><a href="reading.html" class="navlink">Reading</a><a href="streaming.html" class="navlink">Streaming</a><a href="gaming.html" class="navlink">Gaming</a></nav>
+  <button class="global-trigger" id="open-search" type="button" aria-label="Search all resources"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><span>Search</span><kbd>⌘ K</kbd></button>
+</header>
+<main class="directory-main" id="main"><div class="page-intro" data-number="404"><span class="eyebrow">404</span><h1>Page not found</h1><p>That address does not exist.</p><p><a class="source-link" href="index.html">Return home →</a></p></div></main>
+<dialog id="search-dialog" aria-label="Global resource search">
+  <div class="search-head"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="global-query" type="search" maxlength="256" placeholder="Search 2,808 entries" autocomplete="off" aria-label="Search all resources"><button type="button" class="icon-button" id="close-search" aria-label="Close search"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+  <div class="search-filters" id="search-filters"><button type="button" data-cat="all" class="selected" aria-pressed="true">All</button><button type="button" data-cat="reading" aria-pressed="false">Reading</button><button type="button" data-cat="streaming" aria-pressed="false">Streaming</button><button type="button" data-cat="gaming" aria-pressed="false">Gaming</button></div>
+  <div id="search-status" class="search-status" aria-live="polite">Search names, descriptions, categories and URLs.</div>
+  <div id="search-results" class="search-results"></div>
+  <div class="search-foot"><span>↑ ↓ Navigate</span><span>↵ Open</span><span>Esc Close</span></div>
+</dialog>
+<noscript><div class="noscript">The full directory is available without JavaScript. Interactive search and layout controls require JavaScript.</div></noscript>
+</body>
+</html>
